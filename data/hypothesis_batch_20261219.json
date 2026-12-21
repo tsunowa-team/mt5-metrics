@@ -1,0 +1,1464 @@
+{
+  "batch": "hypothesis-batch-20261219",
+  "cost_atr_roundtrip": 0.05,
+  "hypotheses": {
+    "H1": {
+      "params": {
+        "name": "H1",
+        "lots": 0.01,
+        "atr_period": 20,
+        "entry_period": 20,
+        "exit_period": 10,
+        "sl_atr": 3.0,
+        "tp_atr": 0.0
+      },
+      "pooled": {
+        "trades": 35,
+        "mean_pnl_atr_net": 0.173,
+        "total_pnl_atr_net": 6.062,
+        "mean_pnl_atr_gross": 0.223,
+        "total_pnl_atr_gross": 7.812,
+        "max_drawdown_atr": 18.769
+      },
+      "per_symbol": [
+        {
+          "symbol": "USD/JPY",
+          "bars": 269,
+          "trades": 7,
+          "win_rate": 0.143,
+          "mean_pnl_atr_gross": -1.41,
+          "mean_pnl_atr_net": -1.46,
+          "total_pnl_atr_net": -10.217,
+          "max_drawdown_atr": 12.097,
+          "exit_reasons": {
+            "SL": 1,
+            "donchian_exit": 5,
+            "open_at_end": 1
+          }
+        },
+        {
+          "symbol": "EUR/USD",
+          "bars": 269,
+          "trades": 7,
+          "win_rate": 0.286,
+          "mean_pnl_atr_gross": 1.225,
+          "mean_pnl_atr_net": 1.175,
+          "total_pnl_atr_net": 8.227,
+          "max_drawdown_atr": 8.554,
+          "exit_reasons": {
+            "SL": 2,
+            "donchian_exit": 4,
+            "open_at_end": 1
+          }
+        },
+        {
+          "symbol": "GBP/USD",
+          "bars": 269,
+          "trades": 9,
+          "win_rate": 0.222,
+          "mean_pnl_atr_gross": -0.711,
+          "mean_pnl_atr_net": -0.761,
+          "total_pnl_atr_net": -6.85,
+          "max_drawdown_atr": 12.699,
+          "exit_reasons": {
+            "SL": 1,
+            "donchian_exit": 7,
+            "open_at_end": 1
+          }
+        },
+        {
+          "symbol": "AUD/USD",
+          "bars": 269,
+          "trades": 8,
+          "win_rate": 0.625,
+          "mean_pnl_atr_gross": 1.324,
+          "mean_pnl_atr_net": 1.274,
+          "total_pnl_atr_net": 10.19,
+          "max_drawdown_atr": 2.267,
+          "exit_reasons": {
+            "donchian_exit": 7,
+            "open_at_end": 1
+          }
+        },
+        {
+          "symbol": "XAU/USD",
+          "bars": 268,
+          "trades": 4,
+          "win_rate": 0.75,
+          "mean_pnl_atr_gross": 1.228,
+          "mean_pnl_atr_net": 1.178,
+          "total_pnl_atr_net": 4.712,
+          "max_drawdown_atr": 2.433,
+          "exit_reasons": {
+            "donchian_exit": 4
+          }
+        }
+      ],
+      "trade_list": [
+        {
+          "entry_bar": 24,
+          "exit_bar": 34,
+          "direction": "long",
+          "pnl_atr_gross": -3.331,
+          "pnl_atr_net": -3.381,
+          "reason": "donchian_exit",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 36,
+          "exit_bar": 39,
+          "direction": "short",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 67,
+          "exit_bar": 103,
+          "direction": "long",
+          "pnl_atr_gross": -2.103,
+          "pnl_atr_net": -2.153,
+          "reason": "donchian_exit",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 125,
+          "exit_bar": 168,
+          "direction": "long",
+          "pnl_atr_gross": -0.235,
+          "pnl_atr_net": -0.285,
+          "reason": "donchian_exit",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 170,
+          "exit_bar": 181,
+          "direction": "short",
+          "pnl_atr_gross": -2.176,
+          "pnl_atr_net": -2.226,
+          "reason": "donchian_exit",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 193,
+          "exit_bar": 204,
+          "direction": "short",
+          "pnl_atr_gross": -0.953,
+          "pnl_atr_net": -1.003,
+          "reason": "donchian_exit",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 242,
+          "exit_bar": 268,
+          "direction": "long",
+          "pnl_atr_gross": 1.931,
+          "pnl_atr_net": 1.881,
+          "reason": "open_at_end",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 28,
+          "exit_bar": 30,
+          "direction": "short",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 34,
+          "exit_bar": 59,
+          "direction": "long",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 61,
+          "exit_bar": 87,
+          "direction": "short",
+          "pnl_atr_gross": -0.738,
+          "pnl_atr_net": -0.788,
+          "reason": "donchian_exit",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 89,
+          "exit_bar": 114,
+          "direction": "long",
+          "pnl_atr_gross": -0.534,
+          "pnl_atr_net": -0.584,
+          "reason": "donchian_exit",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 116,
+          "exit_bar": 168,
+          "direction": "short",
+          "pnl_atr_gross": 1.326,
+          "pnl_atr_net": 1.276,
+          "reason": "donchian_exit",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 182,
+          "exit_bar": 200,
+          "direction": "long",
+          "pnl_atr_gross": -2.306,
+          "pnl_atr_net": -2.356,
+          "reason": "donchian_exit",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 202,
+          "exit_bar": 268,
+          "direction": "short",
+          "pnl_atr_gross": 16.829,
+          "pnl_atr_net": 16.779,
+          "reason": "open_at_end",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 34,
+          "exit_bar": 52,
+          "direction": "long",
+          "pnl_atr_gross": -2.237,
+          "pnl_atr_net": -2.287,
+          "reason": "donchian_exit",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 60,
+          "exit_bar": 90,
+          "direction": "short",
+          "pnl_atr_gross": -1.061,
+          "pnl_atr_net": -1.111,
+          "reason": "donchian_exit",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 103,
+          "exit_bar": 113,
+          "direction": "long",
+          "pnl_atr_gross": -2.353,
+          "pnl_atr_net": -2.403,
+          "reason": "donchian_exit",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 137,
+          "exit_bar": 148,
+          "direction": "short",
+          "pnl_atr_gross": -0.79,
+          "pnl_atr_net": -0.84,
+          "reason": "donchian_exit",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 157,
+          "exit_bar": 163,
+          "direction": "long",
+          "pnl_atr_gross": -2.735,
+          "pnl_atr_net": -2.785,
+          "reason": "donchian_exit",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 182,
+          "exit_bar": 191,
+          "direction": "long",
+          "pnl_atr_gross": -1.376,
+          "pnl_atr_net": -1.426,
+          "reason": "donchian_exit",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 202,
+          "exit_bar": 224,
+          "direction": "short",
+          "pnl_atr_gross": 1.253,
+          "pnl_atr_net": 1.203,
+          "reason": "donchian_exit",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 237,
+          "exit_bar": 242,
+          "direction": "long",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 244,
+          "exit_bar": 268,
+          "direction": "short",
+          "pnl_atr_gross": 5.899,
+          "pnl_atr_net": 5.849,
+          "reason": "open_at_end",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 21,
+          "exit_bar": 78,
+          "direction": "long",
+          "pnl_atr_gross": 3.864,
+          "pnl_atr_net": 3.814,
+          "reason": "donchian_exit",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 80,
+          "exit_bar": 87,
+          "direction": "short",
+          "pnl_atr_gross": -2.034,
+          "pnl_atr_net": -2.084,
+          "reason": "donchian_exit",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 91,
+          "exit_bar": 116,
+          "direction": "long",
+          "pnl_atr_gross": -0.133,
+          "pnl_atr_net": -0.183,
+          "reason": "donchian_exit",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 129,
+          "exit_bar": 156,
+          "direction": "short",
+          "pnl_atr_gross": 0.826,
+          "pnl_atr_net": 0.776,
+          "reason": "donchian_exit",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 168,
+          "exit_bar": 202,
+          "direction": "long",
+          "pnl_atr_gross": 1.488,
+          "pnl_atr_net": 1.438,
+          "reason": "donchian_exit",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 207,
+          "exit_bar": 227,
+          "direction": "short",
+          "pnl_atr_gross": 0.416,
+          "pnl_atr_net": 0.366,
+          "reason": "donchian_exit",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 232,
+          "exit_bar": 236,
+          "direction": "long",
+          "pnl_atr_gross": -1.946,
+          "pnl_atr_net": -1.996,
+          "reason": "donchian_exit",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 239,
+          "exit_bar": 268,
+          "direction": "short",
+          "pnl_atr_gross": 8.109,
+          "pnl_atr_net": 8.059,
+          "reason": "open_at_end",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 25,
+          "exit_bar": 72,
+          "direction": "long",
+          "pnl_atr_gross": 2.58,
+          "pnl_atr_net": 2.53,
+          "reason": "donchian_exit",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 74,
+          "exit_bar": 171,
+          "direction": "short",
+          "pnl_atr_gross": 1.453,
+          "pnl_atr_net": 1.403,
+          "reason": "donchian_exit",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 173,
+          "exit_bar": 209,
+          "direction": "long",
+          "pnl_atr_gross": -2.383,
+          "pnl_atr_net": -2.433,
+          "reason": "donchian_exit",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 227,
+          "exit_bar": 258,
+          "direction": "short",
+          "pnl_atr_gross": 3.262,
+          "pnl_atr_net": 3.212,
+          "reason": "donchian_exit",
+          "symbol": "XAU/USD"
+        }
+      ]
+    },
+    "H2": {
+      "params": {
+        "name": "H2",
+        "lots": 0.01,
+        "atr_period": 20,
+        "return_period": 12,
+        "pct_window": 100,
+        "pct_low": 30.0,
+        "pct_high": 80.0,
+        "sl_atr": 3.0,
+        "tp_atr": 3.0
+      },
+      "pooled": {
+        "trades": 36,
+        "mean_pnl_atr_net": 0.028,
+        "total_pnl_atr_net": 0.991,
+        "mean_pnl_atr_gross": 0.078,
+        "total_pnl_atr_gross": 2.791,
+        "max_drawdown_atr": 11.794
+      },
+      "per_symbol": [
+        {
+          "symbol": "USD/JPY",
+          "bars": 269,
+          "trades": 11,
+          "win_rate": 0.273,
+          "mean_pnl_atr_gross": -0.621,
+          "mean_pnl_atr_net": -0.671,
+          "total_pnl_atr_net": -7.38,
+          "max_drawdown_atr": 11.121,
+          "exit_reasons": {
+            "SL": 1,
+            "TP": 1,
+            "direction_flip": 9
+          }
+        },
+        {
+          "symbol": "EUR/USD",
+          "bars": 269,
+          "trades": 5,
+          "win_rate": 0.4,
+          "mean_pnl_atr_gross": 0.074,
+          "mean_pnl_atr_net": 0.024,
+          "total_pnl_atr_net": 0.122,
+          "max_drawdown_atr": 1.464,
+          "exit_reasons": {
+            "direction_flip": 4,
+            "open_at_end": 1
+          }
+        },
+        {
+          "symbol": "GBP/USD",
+          "bars": 269,
+          "trades": 8,
+          "win_rate": 0.625,
+          "mean_pnl_atr_gross": 0.785,
+          "mean_pnl_atr_net": 0.735,
+          "total_pnl_atr_net": 5.882,
+          "max_drawdown_atr": 1.522,
+          "exit_reasons": {
+            "TP": 2,
+            "direction_flip": 5,
+            "open_at_end": 1
+          }
+        },
+        {
+          "symbol": "AUD/USD",
+          "bars": 269,
+          "trades": 2,
+          "win_rate": 0.5,
+          "mean_pnl_atr_gross": -0.176,
+          "mean_pnl_atr_net": -0.226,
+          "total_pnl_atr_net": -0.452,
+          "max_drawdown_atr": 1.431,
+          "exit_reasons": {
+            "direction_flip": 2
+          }
+        },
+        {
+          "symbol": "XAU/USD",
+          "bars": 268,
+          "trades": 10,
+          "win_rate": 0.5,
+          "mean_pnl_atr_gross": 0.332,
+          "mean_pnl_atr_net": 0.282,
+          "total_pnl_atr_net": 2.819,
+          "max_drawdown_atr": 5.024,
+          "exit_reasons": {
+            "SL": 1,
+            "TP": 2,
+            "direction_flip": 7
+          }
+        }
+      ],
+      "trade_list": [
+        {
+          "entry_bar": 121,
+          "exit_bar": 145,
+          "direction": "long",
+          "pnl_atr_gross": 3.0,
+          "pnl_atr_net": 2.95,
+          "reason": "TP",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 155,
+          "exit_bar": 158,
+          "direction": "long",
+          "pnl_atr_gross": 0.005,
+          "pnl_atr_net": -0.045,
+          "reason": "direction_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 162,
+          "exit_bar": 167,
+          "direction": "long",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 169,
+          "exit_bar": 181,
+          "direction": "short",
+          "pnl_atr_gross": -2.368,
+          "pnl_atr_net": -2.418,
+          "reason": "direction_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 188,
+          "exit_bar": 192,
+          "direction": "long",
+          "pnl_atr_gross": -0.629,
+          "pnl_atr_net": -0.679,
+          "reason": "direction_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 194,
+          "exit_bar": 205,
+          "direction": "short",
+          "pnl_atr_gross": -1.238,
+          "pnl_atr_net": -1.288,
+          "reason": "direction_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 216,
+          "exit_bar": 219,
+          "direction": "long",
+          "pnl_atr_gross": 0.116,
+          "pnl_atr_net": 0.066,
+          "reason": "direction_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 221,
+          "exit_bar": 228,
+          "direction": "long",
+          "pnl_atr_gross": -1.436,
+          "pnl_atr_net": -1.486,
+          "reason": "direction_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 230,
+          "exit_bar": 236,
+          "direction": "short",
+          "pnl_atr_gross": -1.352,
+          "pnl_atr_net": -1.402,
+          "reason": "direction_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 238,
+          "exit_bar": 239,
+          "direction": "short",
+          "pnl_atr_gross": -0.769,
+          "pnl_atr_net": -0.819,
+          "reason": "direction_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 241,
+          "exit_bar": 254,
+          "direction": "long",
+          "pnl_atr_gross": 0.841,
+          "pnl_atr_net": 0.791,
+          "reason": "direction_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 141,
+          "exit_bar": 153,
+          "direction": "short",
+          "pnl_atr_gross": -0.785,
+          "pnl_atr_net": -0.835,
+          "reason": "direction_flip",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 156,
+          "exit_bar": 160,
+          "direction": "long",
+          "pnl_atr_gross": -0.119,
+          "pnl_atr_net": -0.169,
+          "reason": "direction_flip",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 213,
+          "exit_bar": 227,
+          "direction": "short",
+          "pnl_atr_gross": 0.248,
+          "pnl_atr_net": 0.198,
+          "reason": "direction_flip",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 236,
+          "exit_bar": 237,
+          "direction": "short",
+          "pnl_atr_gross": -0.608,
+          "pnl_atr_net": -0.658,
+          "reason": "direction_flip",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 258,
+          "exit_bar": 268,
+          "direction": "short",
+          "pnl_atr_gross": 1.636,
+          "pnl_atr_net": 1.586,
+          "reason": "open_at_end",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 121,
+          "exit_bar": 125,
+          "direction": "short",
+          "pnl_atr_gross": -0.128,
+          "pnl_atr_net": -0.178,
+          "reason": "direction_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 169,
+          "exit_bar": 172,
+          "direction": "short",
+          "pnl_atr_gross": 0.348,
+          "pnl_atr_net": 0.298,
+          "reason": "direction_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 213,
+          "exit_bar": 221,
+          "direction": "short",
+          "pnl_atr_gross": -0.93,
+          "pnl_atr_net": -0.98,
+          "reason": "direction_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 223,
+          "exit_bar": 236,
+          "direction": "long",
+          "pnl_atr_gross": 3.0,
+          "pnl_atr_net": 2.95,
+          "reason": "TP",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 238,
+          "exit_bar": 239,
+          "direction": "long",
+          "pnl_atr_gross": -1.472,
+          "pnl_atr_net": -1.522,
+          "reason": "direction_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 242,
+          "exit_bar": 249,
+          "direction": "short",
+          "pnl_atr_gross": 3.0,
+          "pnl_atr_net": 2.95,
+          "reason": "TP",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 254,
+          "exit_bar": 262,
+          "direction": "short",
+          "pnl_atr_gross": 0.73,
+          "pnl_atr_net": 0.68,
+          "reason": "direction_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 264,
+          "exit_bar": 268,
+          "direction": "short",
+          "pnl_atr_gross": 1.734,
+          "pnl_atr_net": 1.684,
+          "reason": "open_at_end",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 208,
+          "exit_bar": 224,
+          "direction": "short",
+          "pnl_atr_gross": 1.029,
+          "pnl_atr_net": 0.979,
+          "reason": "direction_flip",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 226,
+          "exit_bar": 238,
+          "direction": "long",
+          "pnl_atr_gross": -1.381,
+          "pnl_atr_net": -1.431,
+          "reason": "direction_flip",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 123,
+          "exit_bar": 130,
+          "direction": "short",
+          "pnl_atr_gross": 3.0,
+          "pnl_atr_net": 2.95,
+          "reason": "TP",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 132,
+          "exit_bar": 143,
+          "direction": "short",
+          "pnl_atr_gross": 1.164,
+          "pnl_atr_net": 1.114,
+          "reason": "direction_flip",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 145,
+          "exit_bar": 152,
+          "direction": "short",
+          "pnl_atr_gross": -0.947,
+          "pnl_atr_net": -0.997,
+          "reason": "direction_flip",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 155,
+          "exit_bar": 156,
+          "direction": "short",
+          "pnl_atr_gross": -0.069,
+          "pnl_atr_net": -0.119,
+          "reason": "direction_flip",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 185,
+          "exit_bar": 189,
+          "direction": "long",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 191,
+          "exit_bar": 192,
+          "direction": "short",
+          "pnl_atr_gross": -0.807,
+          "pnl_atr_net": -0.857,
+          "reason": "direction_flip",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 194,
+          "exit_bar": 202,
+          "direction": "short",
+          "pnl_atr_gross": 0.662,
+          "pnl_atr_net": 0.612,
+          "reason": "direction_flip",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 204,
+          "exit_bar": 223,
+          "direction": "short",
+          "pnl_atr_gross": 1.763,
+          "pnl_atr_net": 1.713,
+          "reason": "direction_flip",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 244,
+          "exit_bar": 247,
+          "direction": "short",
+          "pnl_atr_gross": 3.0,
+          "pnl_atr_net": 2.95,
+          "reason": "TP",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 249,
+          "exit_bar": 258,
+          "direction": "short",
+          "pnl_atr_gross": -1.447,
+          "pnl_atr_net": -1.497,
+          "reason": "direction_flip",
+          "symbol": "XAU/USD"
+        }
+      ]
+    },
+    "H3": {
+      "params": {
+        "name": "H3",
+        "lots": 0.01,
+        "atr_period": 20,
+        "return_period": 60,
+        "sl_atr": 3.0,
+        "tp_atr": 0.0
+      },
+      "pooled": {
+        "trades": 59,
+        "mean_pnl_atr_net": -0.187,
+        "total_pnl_atr_net": -11.058,
+        "mean_pnl_atr_gross": -0.137,
+        "total_pnl_atr_gross": -8.108,
+        "max_drawdown_atr": 22.942
+      },
+      "per_symbol": [
+        {
+          "symbol": "USD/JPY",
+          "bars": 269,
+          "trades": 10,
+          "win_rate": 0.3,
+          "mean_pnl_atr_gross": -0.241,
+          "mean_pnl_atr_net": -0.291,
+          "total_pnl_atr_net": -2.912,
+          "max_drawdown_atr": 5.256,
+          "exit_reasons": {
+            "open_at_end": 1,
+            "sign_flip": 9
+          }
+        },
+        {
+          "symbol": "EUR/USD",
+          "bars": 269,
+          "trades": 10,
+          "win_rate": 0.3,
+          "mean_pnl_atr_gross": 0.653,
+          "mean_pnl_atr_net": 0.603,
+          "total_pnl_atr_net": 6.027,
+          "max_drawdown_atr": 9.597,
+          "exit_reasons": {
+            "SL": 2,
+            "open_at_end": 1,
+            "sign_flip": 7
+          }
+        },
+        {
+          "symbol": "GBP/USD",
+          "bars": 269,
+          "trades": 17,
+          "win_rate": 0.176,
+          "mean_pnl_atr_gross": -0.448,
+          "mean_pnl_atr_net": -0.498,
+          "total_pnl_atr_net": -8.472,
+          "max_drawdown_atr": 16.07,
+          "exit_reasons": {
+            "SL": 2,
+            "open_at_end": 1,
+            "sign_flip": 14
+          }
+        },
+        {
+          "symbol": "AUD/USD",
+          "bars": 269,
+          "trades": 13,
+          "win_rate": 0.231,
+          "mean_pnl_atr_gross": -0.098,
+          "mean_pnl_atr_net": -0.148,
+          "total_pnl_atr_net": -1.925,
+          "max_drawdown_atr": 15.972,
+          "exit_reasons": {
+            "SL": 3,
+            "open_at_end": 1,
+            "sign_flip": 9
+          }
+        },
+        {
+          "symbol": "XAU/USD",
+          "bars": 268,
+          "trades": 9,
+          "win_rate": 0.333,
+          "mean_pnl_atr_gross": -0.37,
+          "mean_pnl_atr_net": -0.42,
+          "total_pnl_atr_net": -3.776,
+          "max_drawdown_atr": 9.042,
+          "exit_reasons": {
+            "SL": 3,
+            "open_at_end": 1,
+            "sign_flip": 5
+          }
+        }
+      ],
+      "trade_list": [
+        {
+          "entry_bar": 61,
+          "exit_bar": 103,
+          "direction": "long",
+          "pnl_atr_gross": -0.792,
+          "pnl_atr_net": -0.842,
+          "reason": "sign_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 105,
+          "exit_bar": 170,
+          "direction": "long",
+          "pnl_atr_gross": -0.011,
+          "pnl_atr_net": -0.061,
+          "reason": "sign_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 172,
+          "exit_bar": 173,
+          "direction": "short",
+          "pnl_atr_gross": -0.624,
+          "pnl_atr_net": -0.674,
+          "reason": "sign_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 175,
+          "exit_bar": 182,
+          "direction": "long",
+          "pnl_atr_gross": -0.882,
+          "pnl_atr_net": -0.932,
+          "reason": "sign_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 184,
+          "exit_bar": 230,
+          "direction": "short",
+          "pnl_atr_gross": 1.098,
+          "pnl_atr_net": 1.048,
+          "reason": "sign_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 232,
+          "exit_bar": 233,
+          "direction": "long",
+          "pnl_atr_gross": -0.147,
+          "pnl_atr_net": -0.197,
+          "reason": "sign_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 235,
+          "exit_bar": 242,
+          "direction": "short",
+          "pnl_atr_gross": -2.378,
+          "pnl_atr_net": -2.428,
+          "reason": "sign_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 244,
+          "exit_bar": 249,
+          "direction": "long",
+          "pnl_atr_gross": -1.12,
+          "pnl_atr_net": -1.17,
+          "reason": "sign_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 251,
+          "exit_bar": 252,
+          "direction": "short",
+          "pnl_atr_gross": 0.12,
+          "pnl_atr_net": 0.07,
+          "reason": "sign_flip",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 254,
+          "exit_bar": 268,
+          "direction": "long",
+          "pnl_atr_gross": 2.324,
+          "pnl_atr_net": 2.274,
+          "reason": "open_at_end",
+          "symbol": "USD/JPY"
+        },
+        {
+          "entry_bar": 61,
+          "exit_bar": 87,
+          "direction": "short",
+          "pnl_atr_gross": -0.738,
+          "pnl_atr_net": -0.788,
+          "reason": "sign_flip",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 89,
+          "exit_bar": 94,
+          "direction": "long",
+          "pnl_atr_gross": 0.844,
+          "pnl_atr_net": 0.794,
+          "reason": "sign_flip",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 96,
+          "exit_bar": 121,
+          "direction": "short",
+          "pnl_atr_gross": 1.625,
+          "pnl_atr_net": 1.575,
+          "reason": "sign_flip",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 123,
+          "exit_bar": 125,
+          "direction": "long",
+          "pnl_atr_gross": -0.39,
+          "pnl_atr_net": -0.44,
+          "reason": "sign_flip",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 127,
+          "exit_bar": 133,
+          "direction": "long",
+          "pnl_atr_gross": -0.401,
+          "pnl_atr_net": -0.451,
+          "reason": "sign_flip",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 135,
+          "exit_bar": 136,
+          "direction": "short",
+          "pnl_atr_gross": -0.284,
+          "pnl_atr_net": -0.334,
+          "reason": "sign_flip",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 138,
+          "exit_bar": 181,
+          "direction": "short",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 183,
+          "exit_bar": 201,
+          "direction": "long",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 203,
+          "exit_bar": 208,
+          "direction": "long",
+          "pnl_atr_gross": -2.222,
+          "pnl_atr_net": -2.272,
+          "reason": "sign_flip",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 210,
+          "exit_bar": 268,
+          "direction": "short",
+          "pnl_atr_gross": 14.093,
+          "pnl_atr_net": 14.043,
+          "reason": "open_at_end",
+          "symbol": "EUR/USD"
+        },
+        {
+          "entry_bar": 61,
+          "exit_bar": 68,
+          "direction": "long",
+          "pnl_atr_gross": -0.189,
+          "pnl_atr_net": -0.239,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 70,
+          "exit_bar": 88,
+          "direction": "short",
+          "pnl_atr_gross": -1.096,
+          "pnl_atr_net": -1.146,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 90,
+          "exit_bar": 94,
+          "direction": "long",
+          "pnl_atr_gross": -0.128,
+          "pnl_atr_net": -0.178,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 96,
+          "exit_bar": 103,
+          "direction": "short",
+          "pnl_atr_gross": -1.055,
+          "pnl_atr_net": -1.105,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 105,
+          "exit_bar": 112,
+          "direction": "short",
+          "pnl_atr_gross": 0.084,
+          "pnl_atr_net": 0.034,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 114,
+          "exit_bar": 120,
+          "direction": "short",
+          "pnl_atr_gross": -2.032,
+          "pnl_atr_net": -2.082,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 122,
+          "exit_bar": 133,
+          "direction": "long",
+          "pnl_atr_gross": -0.075,
+          "pnl_atr_net": -0.125,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 135,
+          "exit_bar": 136,
+          "direction": "short",
+          "pnl_atr_gross": -0.173,
+          "pnl_atr_net": -0.223,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 138,
+          "exit_bar": 140,
+          "direction": "short",
+          "pnl_atr_gross": -0.578,
+          "pnl_atr_net": -0.628,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 142,
+          "exit_bar": 145,
+          "direction": "short",
+          "pnl_atr_gross": -1.081,
+          "pnl_atr_net": -1.131,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 147,
+          "exit_bar": 156,
+          "direction": "short",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 158,
+          "exit_bar": 159,
+          "direction": "long",
+          "pnl_atr_gross": -0.379,
+          "pnl_atr_net": -0.429,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 161,
+          "exit_bar": 173,
+          "direction": "short",
+          "pnl_atr_gross": -1.062,
+          "pnl_atr_net": -1.112,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 175,
+          "exit_bar": 206,
+          "direction": "long",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 208,
+          "exit_bar": 224,
+          "direction": "short",
+          "pnl_atr_gross": -1.558,
+          "pnl_atr_net": -1.608,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 226,
+          "exit_bar": 228,
+          "direction": "long",
+          "pnl_atr_gross": 0.201,
+          "pnl_atr_net": 0.151,
+          "reason": "sign_flip",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 230,
+          "exit_bar": 268,
+          "direction": "short",
+          "pnl_atr_gross": 7.499,
+          "pnl_atr_net": 7.449,
+          "reason": "open_at_end",
+          "symbol": "GBP/USD"
+        },
+        {
+          "entry_bar": 61,
+          "exit_bar": 127,
+          "direction": "long",
+          "pnl_atr_gross": 1.325,
+          "pnl_atr_net": 1.275,
+          "reason": "sign_flip",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 129,
+          "exit_bar": 130,
+          "direction": "long",
+          "pnl_atr_gross": 0.277,
+          "pnl_atr_net": 0.227,
+          "reason": "sign_flip",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 132,
+          "exit_bar": 134,
+          "direction": "short",
+          "pnl_atr_gross": -0.763,
+          "pnl_atr_net": -0.813,
+          "reason": "sign_flip",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 136,
+          "exit_bar": 141,
+          "direction": "long",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 143,
+          "exit_bar": 173,
+          "direction": "short",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 175,
+          "exit_bar": 187,
+          "direction": "short",
+          "pnl_atr_gross": -2.387,
+          "pnl_atr_net": -2.437,
+          "reason": "sign_flip",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 189,
+          "exit_bar": 206,
+          "direction": "long",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 208,
+          "exit_bar": 213,
+          "direction": "long",
+          "pnl_atr_gross": -1.928,
+          "pnl_atr_net": -1.978,
+          "reason": "sign_flip",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 215,
+          "exit_bar": 217,
+          "direction": "long",
+          "pnl_atr_gross": -0.112,
+          "pnl_atr_net": -0.162,
+          "reason": "sign_flip",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 219,
+          "exit_bar": 220,
+          "direction": "long",
+          "pnl_atr_gross": -0.264,
+          "pnl_atr_net": -0.314,
+          "reason": "sign_flip",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 222,
+          "exit_bar": 226,
+          "direction": "short",
+          "pnl_atr_gross": -0.699,
+          "pnl_atr_net": -0.749,
+          "reason": "sign_flip",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 228,
+          "exit_bar": 229,
+          "direction": "short",
+          "pnl_atr_gross": -0.319,
+          "pnl_atr_net": -0.369,
+          "reason": "sign_flip",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 231,
+          "exit_bar": 268,
+          "direction": "short",
+          "pnl_atr_gross": 12.595,
+          "pnl_atr_net": 12.545,
+          "reason": "open_at_end",
+          "symbol": "AUD/USD"
+        },
+        {
+          "entry_bar": 61,
+          "exit_bar": 72,
+          "direction": "long",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 74,
+          "exit_bar": 75,
+          "direction": "long",
+          "pnl_atr_gross": -0.583,
+          "pnl_atr_net": -0.633,
+          "reason": "sign_flip",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 77,
+          "exit_bar": 92,
+          "direction": "long",
+          "pnl_atr_gross": 1.576,
+          "pnl_atr_net": 1.526,
+          "reason": "sign_flip",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 94,
+          "exit_bar": 181,
+          "direction": "short",
+          "pnl_atr_gross": 2.02,
+          "pnl_atr_net": 1.97,
+          "reason": "sign_flip",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 183,
+          "exit_bar": 190,
+          "direction": "long",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 192,
+          "exit_bar": 208,
+          "direction": "long",
+          "pnl_atr_gross": -3.0,
+          "pnl_atr_net": -3.05,
+          "reason": "SL",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 210,
+          "exit_bar": 221,
+          "direction": "long",
+          "pnl_atr_gross": -0.82,
+          "pnl_atr_net": -0.87,
+          "reason": "sign_flip",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 223,
+          "exit_bar": 227,
+          "direction": "long",
+          "pnl_atr_gross": -1.835,
+          "pnl_atr_net": -1.885,
+          "reason": "sign_flip",
+          "symbol": "XAU/USD"
+        },
+        {
+          "entry_bar": 229,
+          "exit_bar": 267,
+          "direction": "short",
+          "pnl_atr_gross": 5.316,
+          "pnl_atr_net": 5.266,
+          "reason": "open_at_end",
+          "symbol": "XAU/USD"
+        }
+      ]
+    }
+  }
+}
